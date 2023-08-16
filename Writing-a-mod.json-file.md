@@ -10,7 +10,7 @@ For a mod to be recognized it must have a file named `mod.json` in the root of t
 
 `AuthorName` (optional) - your name
 
-`GameVersions` (required) - an array of strings specifying the game versions this mod is compatible with. Should be 4 numbers separated by periods. Keep in mind the RiftMAN API adds an extra 0 before the second number in the string (so a version that appears to be calles 1.808.0.0 is actually 1.0808.0.0)
+`GameVersions` (required) - an array of strings specifying the game versions this mod is compatible with. Should be 4 numbers separated by periods. Keep in mind the RiftMAN API adds an extra 0 before the second number in the string (so a version that appears as 1.808.0.0 is actually 1.0808.0.0)
 
 `Patches` (optional) - an array of `PatchInfo`s that specify where patches should be loaded from disk, and written to memory
 
