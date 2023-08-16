@@ -55,7 +55,7 @@ public class MyScript : Script
 }
 ```
 ## Some additional info
-Your script class is just like any other c# class. It can have methods, fields, properties, etc. Anything that you can do in a regular c# class you can do here. Additionally, you have access to the riftMAN assembly (`using riftMAN` and `using riftMAN.Mods` is included by default) so you can access static methods and members from classes like `Memory`. There is also a static property `State` in the Script class that is type `RiftMANState`, you can use it to access riftMan's state, which allows you to get the game's version, PID, process handle, etc.
+Your script class is just like any other c# class. It can have methods, fields, properties, etc. Anything that you can do in a regular c# class you can do here. Additionally, you have access to the riftMAN assembly (`using riftMAN` and `using riftMAN.Mods` is included by default) so you can access static methods and members from classes like `Memory` (see [Working with Memory](https://github.com/king-dedede1/RiftMAN/wiki/Working-with-Memory)). There is also a static property `State` in the Script class that is type `RiftMANState`, you can use it to access riftMan's state, which allows you to get the game's version, PID, process handle, etc.
 
 ## Example scripts
 This script shows a message box when it is started containing the game process's handle.
